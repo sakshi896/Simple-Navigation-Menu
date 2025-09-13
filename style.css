@@ -1,0 +1,40 @@
+/* Page default */
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  scroll-behavior: smooth;   /* enables smooth scrolling */
+}
+
+/* Fixed top menu */
+.menu {
+  background: #222;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  padding: 6px 12px;
+}
+
+.menu a:hover {
+  background: #ff6600;
+  color: #000;
+  border-radius: 4px;
+}
+
+/* Section boxes */
+.part {
+  padding: 80px 20px;  
+  min-height: 100vh;
+}
+
+#start { background: #f0f8ff; }
+#info { background: #fffacd; }
+#projects { background: #e1d3e1; }
+#contactme { background: #c6e9c6; } 
